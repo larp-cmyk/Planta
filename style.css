@@ -1,0 +1,280 @@
+@font-face {
+    font-family: inter1;
+    src: url(fonts/Inter-Regular.otf);
+}
+@font-face {
+     font-family: inter2;
+    src: url(fonts/Inter-Bold.otf);
+}
+@font-face {
+    font-family: inter3;
+    src: url(fonts/Inter-SemiBold.otf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e7edde;
+}
+
+.container {
+    height: 100px;
+    width: 1511px;
+    display: flex;    
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 16px;  
+}
+.p1{
+    font-family: inter1;
+    color: #224722;
+    font-size: 15px;
+}
+
+.logo {
+    width: 106px;
+    height: 29px;
+    
+}
+
+.btn__1 {
+width: 118.97px;
+height: 34px;
+border: 1px solid #224722;
+border-radius: 9999px;
+font-family: inter1;
+color: #224722;
+font-size: 15px;
+background-color: #e7edde;
+}
+
+.tochka{
+    width: 1108px;
+    height: 910px;
+}
+.p2{
+    width: 534px;
+    height: 336px;
+    margin-left: 200px;
+    margin-top: 190px; 
+     font-family: inter2;
+     color: #224722;
+     font-weight: 700;
+     font-size: 100px;
+     line-height: 100px;
+}
+.p3{
+    margin-left: 200px; 
+    font-family: inter1;
+    color: #224722;
+    font-weight: 100;
+    font-size: 19px;
+    line-height: 28px;
+
+}
+.applogo{
+   margin-left: 200px;
+   margin-top:40px;
+    display: flex; 
+    gap: 16px;
+}
+.smartph{
+    margin-left: 760px;
+    margin-top: -980px;
+
+}
+
+.cont2{
+    width: 1108px;
+    height: 498px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 118px;
+    margin-left: 200px;
+}
+
+.text1{
+    margin-left: 115px;
+    margin-top: 65px;
+}
+.p4{
+    font-family: inter1;
+    font-size: 17px;
+    color: #224722;
+
+
+}
+.p5{
+    font-family: inter2;
+    font-size: 56px;
+    color: #224722;
+    margin-top: 12px;
+    line-height: 55px;
+}
+.p6{
+    font-family: inter1;
+    font-size: 20px;
+    color: #224722;
+    margin-top: 22px;
+    line-height: 28px;
+}
+.btn__2{
+    border-radius: 9999px;
+    background: #224722;
+    top: 320px;
+    height: 56px;
+    width: 178px;
+    font-family: inter1;
+    font-size: 15px;
+    color: #E0FFC0;
+    border: none;
+    margin-top: 40px;
+
+}
+.osn3 {
+    margin-top: 120px;
+    width: 1108px;
+    height: 498px;
+}
+.osn4{
+    width: 1108px;
+    height: 498px;
+    margin-top: 128px;
+}
+.osn5{
+    width: 1108px;
+    height: 498px;
+}
+
+.cont3 {
+    display: flex;
+    justify-content: space-between;
+    width: 1108px;
+    margin-left: 200px;
+    margin-top: 65px;
+}
+
+.text2{
+    margin-top: 59px;
+}
+.phott2{
+    margin-top: 8px;
+}
+
+.phott3{
+    margin-top: 6px;
+}
+.text3{
+    margin-right:5px;
+    margin-top: 85px;
+}
+.text4{
+    margin-top: 178px;
+}
+
+.phott4{
+    margin-top: 36px;
+}
+
+.reviews {
+    width: 1512px;
+    height: 780px;
+    text-align: center;
+    margin-top: 170px;
+
+}
+
+.pop{
+    font-family: inter2;
+    font-size: 56px;
+    color: #224722;
+
+}
+
+.photos{
+    align-items: center;
+    margin-top: 56px;
+    margin-left: 542px;
+    display: flex;
+    justify-content: space-between;
+    width: 430px;
+}
+.photos2{
+    margin-top: 81px;
+    
+}
+.photos2r{
+    position: absolute;
+    left: 1px;
+}
+.photos2rr{
+    position: absolute;
+    left: 212px;
+}
+.photos2rrr{
+    position: absolute;
+    left: 1300px;
+}
+.kruzhok{
+    margin-top: 280px;
+}
+
+.wpw{
+    width: 1512px;
+    height: 824px;
+    align-items: center;
+}
+.what{
+    text-align: center;
+    margin-top: -70px;
+    line-height: 78px;
+}
+
+.ovosh{
+    margin-left: 200px;
+    margin-top: 50px;
+}
+.footer{
+    width: 1513px;
+    height: 657px;
+    background-color: #172C17;
+    margin-top: 115px;
+}
+.nav{
+    width: 717px;
+    height: 240px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 593px;
+    font-family: inter3;
+    color: #7C956B;
+    line-height: 40px;
+    font-size: 18px;
+    margin-top: -45px;
+
+}
+.coll{
+    color: #E0FFC0;
+}
+.razm{
+    margin-left: 200px;
+    margin-top: 80px;
+}
+.ssil{
+    width: 336px;
+    height: 37px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 218px;
+    margin-left: 200px;
+}
+.pol{
+    font-family: inter3;
+    font-size: 18px;
+    color: #E0FFC0;
+    margin-left: 984px;
+    margin-top: -30px;
+}
